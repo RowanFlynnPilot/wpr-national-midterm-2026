@@ -24,7 +24,7 @@ export const WPR: Newsroom = {
   domain: "wausaupilotandreview.com",
   home: "WI",
   place: "Wausau, WI",
-  salesEmail: "chris.weber@wausaupilotandreview.com", // Chris Weber. One address, no variants.
+  salesEmail: "weber.chris@wausaupilotandreview.com", // Chris Weber. One address, no variants.
   utmSource: "wausaupilotandreview",
   sponsors: {
     title: null, // the placement under the headline, above the balance of power

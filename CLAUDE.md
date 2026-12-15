@@ -415,7 +415,7 @@ The WPR tracker model (wpr-brand skill, `references/sponsorship.md`). Inventory 
 em dash into a bold offer and a muted place, a Directions chip when there is an address (Apple Maps on Apple hardware, Google
 Maps elsewhere; a button-role span, since the card is already a link), UTM tags on the way out and
 `rel="noopener noreferrer sponsored"`. Open: `OpenSlot`, a dashed card leading with "Sponsorship available", one line of
-value, a "Book this placement →" mailto to the newsroom's `salesEmail` (WPR's is chris.weber@wausaupilotandreview.com, the one address) with the
+value, a "Book this placement →" mailto to the newsroom's `salesEmail` (WPR's is weber.chris@wausaupilotandreview.com, the one address) with the
 placement in the subject, which also copies the address and confirms inline. `?demo` fills every open slot with "Your Brand
 Here" under a ribbon that names itself a sales preview; sold slots are never overridden. The footer carries "Advertise on this
 page". To sell the slot: fill in `sponsors.title` on the newsroom's entry in `src/newsrooms.ts`, drop the logo in `public/sponsors/`, commit.
